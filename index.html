@@ -155,6 +155,16 @@ header.bar{position:sticky;top:0;z-index:50;background:rgba(236,237,233,.94);bac
 .inv-row.total{background:var(--acero);color:var(--niebla);border-bottom:none}
 .inv-row.total .ip{font-size:1.7rem;font-weight:800;color:var(--carmin-lite)}
 .inv-row.total .is{color:var(--muted-dark)}
+.pay{margin-top:26px;border:1px solid var(--rule)}
+.pay-head{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:16px 22px;border-bottom:1px solid var(--rule);flex-wrap:wrap}
+.pay-head .mono{color:var(--carmin)}
+.pay-head .ph{font-size:.86rem;color:var(--muted)}
+.pay-row{display:grid;grid-template-columns:36px 1fr auto auto;gap:16px;align-items:center;padding:14px 22px;border-bottom:1px solid var(--rule)}
+.pay-row:last-child{border-bottom:none}
+.pay-row .pn{font-family:"IBM Plex Mono",monospace;font-size:.62rem;letter-spacing:.1em;color:var(--muted)}
+.pay-row .pw{font-family:"Archivo";font-weight:600;font-size:.96rem;letter-spacing:-.01em}
+.pay-row .pp{font-family:"IBM Plex Mono",monospace;font-size:.66rem;letter-spacing:.1em;color:var(--carmin);text-align:right}
+.pay-row .pa{font-family:"Archivo";font-weight:700;font-size:1rem;letter-spacing:-.02em;text-align:right;white-space:nowrap;min-width:110px}
 .terms{display:grid;grid-template-columns:repeat(2,1fr);gap:26px;margin-top:34px}
 .terms .t{border-top:2px solid var(--carmin);padding-top:14px}
 .terms .t .mono{color:var(--carmin);display:block;margin-bottom:8px}
@@ -169,6 +179,8 @@ footer{background:var(--acero);color:var(--niebla);padding:70px 0 56px}
   .wrap{padding:0 20px}
   .cols,.side,.cols-3,.princ,.panels,.panels-b,.terms,.reframe{grid-template-columns:1fr;gap:22px}
   .stats,.swatches,.cols-4{grid-template-columns:1fr 1fr;gap:18px}
+  .pay-row{grid-template-columns:1fr auto;gap:6px 14px}
+  .pay-row .pn{display:none}
   .insight{grid-template-columns:1fr;gap:10px}
   .tl-row{grid-template-columns:1fr;gap:8px}
   .tl-scale{margin-left:0}
@@ -628,8 +640,20 @@ footer{background:var(--acero);color:var(--niebla);padding:70px 0 56px}
       </div>
     </div>
 
+    <div class="pay rv">
+      <div class="pay-head">
+        <span class="mono">Calendario de pagos</span>
+        <span class="ph">Cinco cuotas distribuidas en cinco meses, ponderadas según la carga de trabajo de cada etapa</span>
+      </div>
+      <div class="pay-row"><span class="pn">01</span><span class="pw">Fines de septiembre</span><span class="pp">25%</span><span class="pa">$812.500</span></div>
+      <div class="pay-row"><span class="pn">02</span><span class="pw">Fines de octubre</span><span class="pp">25%</span><span class="pa">$812.500</span></div>
+      <div class="pay-row"><span class="pn">03</span><span class="pw">Fines de noviembre</span><span class="pp">25%</span><span class="pa">$812.500</span></div>
+      <div class="pay-row"><span class="pn">04</span><span class="pw">Fines de diciembre</span><span class="pp">15%</span><span class="pa">$487.500</span></div>
+      <div class="pay-row"><span class="pn">05</span><span class="pw">Al cierre de la campaña de LinkedIn</span><span class="pp">10%</span><span class="pa">$325.000</span></div>
+    </div>
+
     <div class="terms rv">
-      <div class="t"><span class="mono">Forma de pago</span><p>50% al inicio de cada fase y 50% contra entrega. Cada fase se factura por separado.</p></div>
+      <div class="t"><span class="mono">Forma de pago</span><p>El total se distribuye en cinco cuotas a lo largo de cinco meses, según el calendario anterior. Las primeras concentran el mayor porcentaje porque ahí se produce el brandbook y la web.</p></div>
       <div class="t"><span class="mono">Rondas de revisión</span><p>Fase 1: kick-off, sesión de preguntas y dos rondas. Fase 2: dos rondas. Fase 3: una ronda.</p></div>
       <div class="t"><span class="mono">Acompañamiento al desarrollo</span><p>Hasta 6 semanas desde la entrega del prototipo.</p></div>
       <div class="t"><span class="mono">Fuera de alcance</span><p>Desarrollo web, producción fotográfica y audiovisual, inversión en pauta y compra de licencias tipográficas o de imagen.</p></div>
